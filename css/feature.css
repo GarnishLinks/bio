@@ -125,3 +125,27 @@ main {
   align-items: center;
   justify-content: center;
 }
+
+/** =============== Scrollbar Style =============== */
+
+/* Chrome, Edge and Safari */
+*::-webkit-scrollbar {
+  width: 5px;
+}
+
+*::-webkit-scrollbar-track {
+  background: var(--black);
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: rgba(var(--white-rgb), 0.3);
+  border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -moz-border-radius: 3px;
+  -ms-border-radius: 3px;
+  -o-border-radius: 3px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  cursor: pointer;
+}
