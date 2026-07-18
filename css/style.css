@@ -13,6 +13,12 @@
   object-fit: cover;
 }
 
+#bio .profile,
+#bio .caption,
+#bio .contact-us {
+  display: none;
+}
+
 #bio {
   position: relative;
   width: 100%;
