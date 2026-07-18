@@ -1,0 +1,356 @@
+/** =============== Rokh fonts =============== */
+@font-face {
+  font-family: rokh;
+  font-style: normal;
+  font-weight: 50;
+  src:
+    url("../assets/fonts/Rokh/woff/Rokh-HairLine.woff") format("woff"),
+    url("../assets/fonts/Rokh/woff2/Rokh-HairLine.woff2") format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: rokh;
+  font-style: normal;
+  font-weight: 100;
+  src:
+    url("../assets/fonts/Rokh/woff/Rokh-Thin.woff") format("woff"),
+    url("../assets/fonts/Rokh/woff2/Rokh-Thin.woff2") format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: rokh;
+  font-style: normal;
+  font-weight: 150;
+  src:
+    url("../assets/fonts/Rokh/woff/Rokh-ExtraLight.woff") format("woff"),
+    url("../assets/fonts/Rokh/woff2/Rokh-ExtraLight.woff2") format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: rokh;
+  font-style: normal;
+  font-weight: 200;
+  src:
+    url("../assets/fonts/Rokh/woff/Rokh-Light.woff") format("woff"),
+    url("../assets/fonts/Rokh/woff2/Rokh-Light.woff2") format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: rokh;
+  font-style: normal;
+  font-weight: 250;
+  src:
+    url("../assets/fonts/Rokh/woff/Rokh-Normal.woff") format("woff"),
+    url("../assets/fonts/Rokh/woff2/Rokh-Normal.woff2") format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: rokh;
+  font-style: normal;
+  font-weight: 300;
+  src:
+    url("../assets/fonts/Rokh/woff/Rokh-Regular.woff") format("woff"),
+    url("../assets/fonts/Rokh/woff2/Rokh-Regular.woff2") format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: rokh;
+  font-style: normal;
+  font-weight: 400;
+  src:
+    url("../assets/fonts/Rokh/woff/Rokh-Medium.woff") format("woff"),
+    url("../assets/fonts/Rokh/woff2/Rokh-Medium.woff2") format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: rokh;
+  font-style: normal;
+  font-weight: 500;
+  src:
+    url("../assets/fonts/Rokh/woff/Rokh-SemiBold.woff") format("woff"),
+    url("../assets/fonts/Rokh/woff2/Rokh-SemiBold.woff2") format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: rokh;
+  font-style: normal;
+  font-weight: 600;
+  src:
+    url("../assets/fonts/Rokh/woff/Rokh-Bold.woff") format("woff"),
+    url("../assets/fonts/Rokh/woff2/Rokh-Bold.woff2") format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: rokh;
+  font-style: normal;
+  font-weight: 700;
+  src:
+    url("../assets/fonts/Rokh/woff/Rokh-UltraBold.woff") format("woff"),
+    url("../assets/fonts/Rokh/woff2/Rokh-UltraBold.woff2") format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: rokh;
+  font-style: normal;
+  font-weight: 800;
+  src:
+    url("../assets/fonts/Rokh/woff/Rokh-ExtraBold.woff") format("woff"),
+    url("../assets/fonts/Rokh/woff2/Rokh-ExtraBold.woff2") format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: rokh;
+  font-style: normal;
+  font-weight: 900;
+  src:
+    url("../assets/fonts/Rokh/woff/Rokh-Black.woff") format("woff"),
+    url("../assets/fonts/Rokh/woff2/Rokh-Black.woff2") format("woff2");
+  font-display: fallback;
+}
+
+/*?-----------------------  Rokh - Farsi Number  */
+@font-face {
+  font-family: rokh-num;
+  font-style: normal;
+  font-weight: 50;
+  src:
+    url("../assets/fonts/Rokh/Number/woff/RokhFaNum-HairLine.woff")
+      format("woff"),
+    url("../assets/fonts/Rokh/Number/woff2/RokhFaNum-HairLine.woff2")
+      format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: rokh-num;
+  font-style: normal;
+  font-weight: 100;
+  src:
+    url("../assets/fonts/Rokh/Number/woff/RokhFaNum-Thin.woff") format("woff"),
+    url("../assets/fonts/Rokh/Number/woff2/RokhFaNum-Thin.woff2")
+      format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: rokh-num;
+  font-style: normal;
+  font-weight: 150;
+  src:
+    url("../assets/fonts/Rokh/Number/woff/RokhFaNum-ExtraLight.woff")
+      format("woff"),
+    url("../assets/fonts/Rokh/Number/woff2/RokhFaNum-ExtraLight.woff2")
+      format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: rokh-num;
+  font-style: normal;
+  font-weight: 200;
+  src:
+    url("../assets/fonts/Rokh/Number/woff/RokhFaNum-Light.woff") format("woff"),
+    url("../assets/fonts/Rokh/Number/woff2/RokhFaNum-Light.woff2")
+      format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: rokh-num;
+  font-style: normal;
+  font-weight: 250;
+  src:
+    url("../assets/fonts/Rokh/Number/woff/RokhFaNum-Normal.woff") format("woff"),
+    url("../assets/fonts/Rokh/Number/woff2/RokhFaNum-Normal.woff2")
+      format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: rokh-num;
+  font-style: normal;
+  font-weight: 300;
+  src:
+    url("../assets/fonts/Rokh/Number/woff/RokhFaNum-Regular.woff")
+      format("woff"),
+    url("../assets/fonts/Rokh/Number/woff2/RokhFaNum-Regular.woff2")
+      format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: rokh-num;
+  font-style: normal;
+  font-weight: 400;
+  src:
+    url("../assets/fonts/Rokh/Number/woff/RokhFaNum-Medium.woff") format("woff"),
+    url("../assets/fonts/Rokh/Number/woff2/RokhFaNum-Medium.woff2")
+      format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: rokh-num;
+  font-style: normal;
+  font-weight: 500;
+  src:
+    url("../assets/fonts/Rokh/Number/woff/RokhFaNum-SemiBold.woff")
+      format("woff"),
+    url("../assets/fonts/Rokh/Number/woff2/RokhFaNum-SemiBold.woff2")
+      format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: rokh-num;
+  font-style: normal;
+  font-weight: 600;
+  src:
+    url("../assets/fonts/Rokh/Number/woff/RokhFaNum-Bold.woff") format("woff"),
+    url("../assets/fonts/Rokh/Number/woff2/RokhFaNum-Bold.woff2")
+      format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: rokh-num;
+  font-style: normal;
+  font-weight: 700;
+  src:
+    url("../assets/fonts/Rokh/Number/woff/RokhFaNum-UltraBold.woff")
+      format("woff"),
+    url("../assets/fonts/Rokh/Number/woff2/RokhFaNum-UltraBold.woff2")
+      format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: rokh-num;
+  font-style: normal;
+  font-weight: 800;
+  src:
+    url("../assets/fonts/Rokh/Number/woff/RokhFaNum-ExtraBold.woff")
+      format("woff"),
+    url("../assets/fonts/Rokh/Number/woff2/RokhFaNum-ExtraBold.woff2")
+      format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: rokh-num;
+  font-style: normal;
+  font-weight: 900;
+  src:
+    url("../assets/fonts/Rokh/Number/woff/RokhFaNum-Black.woff") format("woff"),
+    url("../assets/fonts/Rokh/Number/woff2/RokhFaNum-Black.woff2")
+      format("woff2");
+  font-display: fallback;
+}
+
+/** =============== Doran fonts =============== */
+@font-face {
+  font-family: doran;
+  font-style: normal;
+  font-weight: 100;
+  src:
+    url("../assets/fonts/Doran/woff/Doran-Thin.woff") format("woff"),
+    url("../assets/fonts/Doran/woff2/Doran-Thin.woff2") format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: doran;
+  font-style: normal;
+  font-weight: 300;
+  src:
+    url("../assets/fonts/Doran/woff/Doran-Light.woff") format("woff"),
+    url("../assets/fonts/Doran/woff2/Doran-Light.woff2") format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: doran;
+  font-style: normal;
+  font-weight: normal;
+  src:
+    url("../assets/fonts/Doran/woff/Doran-Regular.woff") format("woff"),
+    url("../assets/fonts/Doran/woff2/Doran-Regular.woff2") format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: doran;
+  font-style: normal;
+  font-weight: 500;
+  src:
+    url("../assets/fonts/Doran/woff/Doran-Medium.woff") format("woff"),
+    url("../assets/fonts/Doran/woff2/Doran-Medium.woff2") format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: doran;
+  font-style: normal;
+  font-weight: bold;
+  src:
+    url("../assets/fonts/Doran/woff/Doran-Bold.woff") format("woff"),
+    url("../assets/fonts/Doran/woff2/Doran-Bold.woff2") format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: doran;
+  font-style: normal;
+  font-weight: 800;
+  src:
+    url("../assets/fonts/Doran/woff/Doran-ExtraBold.woff") format("woff"),
+    url("../assets/fonts/Doran/woff2/Doran-ExtraBold.woff2") format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: doran;
+  font-style: normal;
+  font-weight: 900;
+  src:
+    url("../assets/fonts/Doran/woff/Doran-Black.woff") format("woff"),
+    url("../assets/fonts/Doran/woff2/Doran-Black.woff2") format("woff2");
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: doran;
+  font-style: normal;
+  font-weight: 1000;
+  src:
+    url("../assets/fonts/Doran/woff/Doran-ExtraBlack.woff") format("woff"),
+    url("../assets/fonts/Doran/woff2/Doran-ExtraBlack.woff2") format("woff2");
+  font-display: fallback;
+}
+
+/* ======= Variable   */
+@font-face {
+  font-family: doran-vf;
+  font-style: normal;
+  font-weight: 100;
+  src:
+    url("../assets/fonts/Doran/Variable/Doran-VF.woff") format("woff"),
+    url("../assets/fonts/Doran/Variable/Doran-VF.woff2") format("woff2");
+  font-display: fallback;
+}
+/* برای وارد کرد وریبل فونت  */
+/* feature.css در  */
+/* @supports (font-variation-settings: normal) بخش  */
+/* font-variation-settings: "wght" 100 900, "DOTS" 0 1;    اضافه میشه */
+/* font-variation-settings:"wght" 100 , "DOTS" 0;  هرجا نیاز بود به این شکل وارد میشه */

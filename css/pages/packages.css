@@ -1,0 +1,9 @@
+#packages {
+  width: 100%;
+  height: 100dvh;
+}
+
+h1 {
+  color: white;
+  font-size: var(--text-big);
+}

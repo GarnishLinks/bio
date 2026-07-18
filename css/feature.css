@@ -1,0 +1,127 @@
+@import url(./fonts.css);
+
+:root {
+  --primary: #eb593a;
+  --primary-rgb: 235, 89, 58;
+  --border: #ffffffbb;
+  --white: #fff;
+  --white-rgb: 255, 255, 255;
+  --black: #000;
+  --black-rgb: 0, 0, 0;
+
+  /* Filter color */
+  --white-f: brightness(0) saturate(100%) invert(100%) sepia(100%) saturate(0%)
+    hue-rotate(288deg) brightness(102%) contrast(102%);
+  --bg-f: brightness(0) saturate(100%) invert(10%) sepia(0%) saturate(45%)
+    hue-rotate(173deg) brightness(97%) contrast(99%);
+  --primary-f: brightness(0) saturate(100%) invert(38%) sepia(96%)
+    saturate(620%) hue-rotate(329deg) brightness(98%) contrast(94%);
+  --black-f: brightness(0) saturate(100%) invert(0%) sepia(0%) saturate(0%)
+    hue-rotate(324deg) brightness(96%) contrast(104%);
+
+  /* Font size */
+  --text-xxs: 8px;
+  --text-xs: 10px;
+  --text-sm: 12px;
+  --text-primary: 14px;
+  --text-md: 16px;
+  --text-lg: 18px;
+  --text-xl: 24px;
+  --text-xxl: 30px;
+  --text-big: 35px;
+
+  color-scheme: light;
+}
+img,
+svg {
+  forced-color-adjust: none;
+}
+*,
+*:after,
+*:before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: rokh;
+  font-weight: 300;
+  line-height: 1.6;
+  text-decoration: none;
+  list-style: none;
+  outline: none;
+  -webkit-user-drag: none;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: light;
+  forced-color-adjust: none;
+  -webkit-text-size-adjust: 100%;
+  -webkit-color-scheme: only light;
+}
+
+body {
+  width: 100vw;
+  height: 100dvh;
+  direction: rtl;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  color: var(--white);
+  background: var(--black);
+  user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-color-scheme: light;
+  color-scheme: light;
+}
+
+a {
+  -webkit-tap-highlight-color: transparent;
+  color: var(--black);
+}
+
+@supports (font-variation-settings: normal) {
+  *,
+  :after,
+  :before {
+    font-family:
+      rokh,
+      system-ui,
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      Roboto,
+      Oxygen,
+      Ubuntu,
+      Cantarell,
+      "Open Sans",
+      "Helvetica Neue",
+      sans-serif;
+  }
+}
+
+main {
+  width: 100vw;
+  height: 100dvh;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  visibility: hidden;
+}
+
+.container {
+  width: 100%;
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 5% 5%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
