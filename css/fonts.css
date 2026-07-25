@@ -264,8 +264,8 @@
   font-style: normal;
   font-weight: 100;
   src:
-    url("../assets/fonts/Doran/woff/Doran-Thin.woff") format("woff"),
-    url("../assets/fonts/Doran/woff2/Doran-Thin.woff2") format("woff2");
+    url("../assets/fonts/Doran/woff/DoranFaNum-Thin.woff") format("woff"),
+    url("../assets/fonts/Doran/woff2/DoranFaNum-Thin.woff2") format("woff2");
   font-display: fallback;
 }
 
@@ -274,8 +274,8 @@
   font-style: normal;
   font-weight: 300;
   src:
-    url("../assets/fonts/Doran/woff/Doran-Light.woff") format("woff"),
-    url("../assets/fonts/Doran/woff2/Doran-Light.woff2") format("woff2");
+    url("../assets/fonts/Doran/woff/DoranFaNum-Light.woff") format("woff"),
+    url("../assets/fonts/Doran/woff2/DoranFaNum-Light.woff2") format("woff2");
   font-display: fallback;
 }
 
@@ -284,8 +284,8 @@
   font-style: normal;
   font-weight: normal;
   src:
-    url("../assets/fonts/Doran/woff/Doran-Regular.woff") format("woff"),
-    url("../assets/fonts/Doran/woff2/Doran-Regular.woff2") format("woff2");
+    url("../assets/fonts/Doran/woff/DoranFaNum-Regular.woff") format("woff"),
+    url("../assets/fonts/Doran/woff2/DoranFaNum-Regular.woff2") format("woff2");
   font-display: fallback;
 }
 
@@ -294,8 +294,8 @@
   font-style: normal;
   font-weight: 500;
   src:
-    url("../assets/fonts/Doran/woff/Doran-Medium.woff") format("woff"),
-    url("../assets/fonts/Doran/woff2/Doran-Medium.woff2") format("woff2");
+    url("../assets/fonts/Doran/woff/DoranFaNum-Medium.woff") format("woff"),
+    url("../assets/fonts/Doran/woff2/DoranFaNum-Medium.woff2") format("woff2");
   font-display: fallback;
 }
 
@@ -304,8 +304,8 @@
   font-style: normal;
   font-weight: bold;
   src:
-    url("../assets/fonts/Doran/woff/Doran-Bold.woff") format("woff"),
-    url("../assets/fonts/Doran/woff2/Doran-Bold.woff2") format("woff2");
+    url("../assets/fonts/Doran/woff/DoranFaNum-Bold.woff") format("woff"),
+    url("../assets/fonts/Doran/woff2/DoranFaNum-Bold.woff2") format("woff2");
   font-display: fallback;
 }
 
@@ -314,8 +314,9 @@
   font-style: normal;
   font-weight: 800;
   src:
-    url("../assets/fonts/Doran/woff/Doran-ExtraBold.woff") format("woff"),
-    url("../assets/fonts/Doran/woff2/Doran-ExtraBold.woff2") format("woff2");
+    url("../assets/fonts/Doran/woff/DoranFaNum-ExtraBold.woff") format("woff"),
+    url("../assets/fonts/Doran/woff2/DoranFaNum-ExtraBold.woff2")
+      format("woff2");
   font-display: fallback;
 }
 
@@ -324,8 +325,8 @@
   font-style: normal;
   font-weight: 900;
   src:
-    url("../assets/fonts/Doran/woff/Doran-Black.woff") format("woff"),
-    url("../assets/fonts/Doran/woff2/Doran-Black.woff2") format("woff2");
+    url("../assets/fonts/Doran/woff/DoranFaNum-Black.woff") format("woff"),
+    url("../assets/fonts/Doran/woff2/DoranFaNum-Black.woff2") format("woff2");
   font-display: fallback;
 }
 
@@ -334,8 +335,9 @@
   font-style: normal;
   font-weight: 1000;
   src:
-    url("../assets/fonts/Doran/woff/Doran-ExtraBlack.woff") format("woff"),
-    url("../assets/fonts/Doran/woff2/Doran-ExtraBlack.woff2") format("woff2");
+    url("../assets/fonts/Doran/woff/DoranFaNum-ExtraBlack.woff") format("woff"),
+    url("../assets/fonts/Doran/woff2/DoranFaNum-ExtraBlack.woff2")
+      format("woff2");
   font-display: fallback;
 }
 
@@ -349,6 +351,7 @@
     url("../assets/fonts/Doran/Variable/Doran-VF.woff2") format("woff2");
   font-display: fallback;
 }
+/* عدد وریبل فونت انگلیسی است */
 /* برای وارد کرد وریبل فونت  */
 /* feature.css در  */
 /* @supports (font-variation-settings: normal) بخش  */
