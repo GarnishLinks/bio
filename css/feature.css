@@ -3,11 +3,13 @@
 :root {
   --primary: #eb593a;
   --primary-rgb: 235, 89, 58;
+  --primary-dark: #70453b;
   --border: #ffffffbb;
   --white: #fff;
   --white-rgb: 255, 255, 255;
   --black: #000;
   --black-rgb: 0, 0, 0;
+  --gray: #676767bb;
 
   /* Filter color */
   --white-f: brightness(0) saturate(100%) invert(100%) sepia(100%) saturate(0%)
@@ -26,16 +28,18 @@
   --text-primary: 14px;
   --text-md: 16px;
   --text-lg: 18px;
-  --text-xl: 24px;
+  --text-xl: 20px;
+  --text-xxl: 22px;
+  --text-big: 24px;
+  --text-extra: 30px;
+
+  /* --text-xl: 24px;
   --text-xxl: 30px;
-  --text-big: 35px;
+  --text-big: 35px; */
 
   color-scheme: light;
 }
-img,
-svg {
-  forced-color-adjust: none;
-}
+
 *,
 *:after,
 *:before {
@@ -60,16 +64,17 @@ html {
 }
 
 body {
-  width: 100vw;
-  height: 100dvh;
+  width: 100%;
+  min-height: 100dvh;
   direction: rtl;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  overflow: hidden;
   color: var(--white);
-  background: var(--black);
+  background: url(../assets/images/bg-colors/bg-color.webp) center;
+  background-repeat: no-repeat;
+  background-size: cover;
   user-select: none;
   -webkit-touch-callout: none;
   -webkit-user-select: none;
@@ -78,6 +83,29 @@ body {
   -ms-user-select: none;
   -webkit-color-scheme: light;
   color-scheme: light;
+}
+
+.mobile-frame {
+  width: 100%;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  overflow: hidden;
+  transform: none !important;
+}
+
+main {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
 }
 
 a {
@@ -105,25 +133,101 @@ a {
   }
 }
 
-main {
-  width: 100vw;
-  height: 100dvh;
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  visibility: hidden;
+img,
+svg {
+  forced-color-adjust: none;
 }
 
 .container {
   width: 100%;
-  max-width: 1024px;
+  padding: 0 7%;
   margin: 0 auto;
-  padding: 5% 5%;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
+}
+
+/** =============== Navbar Style =============== */
+header {
+  position: relative;
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+header nav {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 5;
+}
+
+header nav .icon {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+header nav .icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/** =============== Footer Style =============== */
+
+footer {
+  width: 100%;
+  height: 1px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding-bottom: 5px;
+  background: transparent;
+  z-index: 5;
+}
+
+footer .logo {
+  width: 18px;
+  height: fit-content;
+  margin-left: 10px;
+}
+
+footer .logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.copyright {
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  direction: ltr;
+  unicode-bidi: bidi-override;
+}
+
+.copyright p {
+  color: var(--white);
+  font-size: var(--text-sm);
+  font-family: Arial, Helvetica, sans-serif;
+  margin-left: 3px;
+}
+
+.copyright b {
+  font-weight: 400;
 }
 
 /** =============== Scrollbar Style =============== */
@@ -131,10 +235,12 @@ main {
 /* Chrome, Edge and Safari */
 *::-webkit-scrollbar {
   width: 5px;
+  background: transparent;
 }
 
 *::-webkit-scrollbar-track {
-  background: var(--black);
+  margin: 15px 0;
+  background: transparent;
 }
 
 *::-webkit-scrollbar-thumb {
@@ -148,4 +254,59 @@ main {
 
 *::-webkit-scrollbar-thumb:hover {
   cursor: pointer;
+}
+
+/** =============== Responsive =============== */
+
+@media (min-width: 768px) and (max-width: 991px) {
+  header nav {
+    top: 25px;
+    right: 25px;
+    width: 65px;
+    height: 65px;
+  }
+  footer .logo {
+    width: 35px;
+    margin-left: 25px;
+  }
+  .copyright p {
+    font-size: var(--text-md);
+  }
+}
+
+@media (min-width: 900px) {
+  .mobile-frame {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+  }
+
+  .mobile-frame::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    padding: 2px;
+    background: linear-gradient(120deg, #ab4b13, #5e5e5e, #fff, #ab4b13);
+    mask:
+      linear-gradient(#fff 0 0) content-box,
+      linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    border-radius: inherit;
+    pointer-events: none;
+    z-index: 999;
+  }
+}
+
+@media (min-width: 1024px) {
+  .mobile-frame {
+    width: min(40vw, 430px);
+    max-height: calc(100dvh - 40px);
+    aspect-ratio: 9 / 16;
+  }
+}
+
+@media (min-width: 1024px) and (min-height: 900px) {
+  .mobile-frame {
+    max-height: 70dvh;
+  }
 }
