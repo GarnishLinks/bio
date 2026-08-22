@@ -1,9 +1,397 @@
 #about-us {
+  position: relative;
   width: 100%;
-  height: 100dvh;
+  height: auto;
+  z-index: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  overflow-x: hidden;
+  padding-top: 30px;
 }
 
-h1 {
-  color: white;
-  font-size: var(--text-big);
+#about-us h2 {
+  font-family: doran;
+  font-weight: 500;
+  color: var(--primary);
+  font-size: var(--text-xl);
+  text-shadow: 5px 0px 9px black;
+  padding-bottom: 15px;
+}
+
+#about-us h3 {
+  color: var(--white);
+  margin-bottom: 20px;
+  font-size: var(--text-lg);
+  text-shadow: 5px 0px 9px black;
+}
+
+#about-us p:not(.copyright p) {
+  color: var(--white);
+  margin-bottom: 20px;
+  font-size: var(--text-xl);
+  text-shadow: 5px 0px 9px black;
+}
+
+#about-us p b {
+  color: var(--primary);
+  font-weight: 400;
+}
+
+/** ================ Intro  ================ */
+
+#about-us .intro {
+  position: relative;
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#about-us .intro .poster {
+  width: 90%;
+  height: auto;
+  object-fit: contain;
+}
+
+#about-us .intro .titles {
+  position: relative;
+  width: 100%;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-top: 20px;
+  perspective: 1000px;
+}
+
+#about-us .intro .titles p {
+  font-size: var(--text-xxl);
+  font-weight: 500;
+  opacity: 0;
+  animation: 0.8s ease forwards;
+  -webkit-animation: 0.8s ease forwards;
+  margin-bottom: 10px;
+}
+
+@keyframes fromRight {
+  from {
+    opacity: 0;
+    transform: translateX(80px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fromLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-80px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+#about-us .intro .titles p:nth-child(odd) {
+  animation-name: fromRight;
+}
+
+#about-us .intro .titles p:nth-child(even) {
+  animation-name: fromLeft;
+}
+
+#about-us .intro .titles p:nth-child(1) {
+  animation-name: fromRight;
+  animation-delay: 1s;
+}
+
+#about-us .intro .titles p:nth-child(2) {
+  animation-name: fromLeft;
+  animation-delay: 1.5s;
+}
+
+#about-us .intro .titles p:nth-child(3) {
+  animation-name: fromRight;
+  animation-delay: 2s;
+}
+
+#about-us .intro .titles p:nth-child(4) {
+  animation-name: fromLeft;
+  animation-delay: 2.5s;
+}
+
+/** ================  Blueberry Image   ================ */
+
+#about-us .blueberry {
+  position: relative;
+  flex-shrink: 0;
+  width: calc(100% + 8%);
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-top: 30px;
+  transform: rotate(-10deg);
+  -webkit-transform: rotate(-10deg);
+  -moz-transform: rotate(-10deg);
+  -ms-transform: rotate(-10deg);
+  -o-transform: rotate(-10deg);
+}
+
+#about-us .blueberry img:first-child {
+  position: absolute;
+  top: 0;
+  right: -35px;
+  width: 45px;
+  height: 45px;
+  object-fit: cover;
+  animation: rollRightToLeft 5s linear infinite;
+  -webkit-animation: rollRightToLeft 5s linear infinite;
+}
+
+#about-us .blueberry img:last-child {
+  position: absolute;
+  top: 0;
+  right: -35px;
+  width: 40px;
+  height: 40px;
+  animation: rollRightToLeft 5s linear infinite;
+  -webkit-animation: rollRightToLeft 5s linear infinite;
+  animation-delay: 7s;
+}
+
+@keyframes rollRightToLeft {
+  0% {
+    right: -35px;
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-360deg);
+  }
+  50% {
+    transform: rotate(-720deg);
+  }
+  75% {
+    transform: rotate(-1080deg);
+  }
+  100% {
+    right: calc(100% + 35px);
+    transform: rotate(-1440deg);
+  }
+}
+
+/** ================ Paragraph-1 ================ */
+
+#about-us .p-1 {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  text-align: justify;
+}
+
+/** ================ Paragraph-2 ================ */
+
+#about-us .p-2 {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+#about-us .p-2 p {
+  width: 65%;
+  text-align: right;
+}
+
+/* ! پرتقال  */
+#about-us .p-2 img {
+  position: absolute;
+  top: 20px;
+  right: 67%;
+  width: fit-content;
+  height: 100%;
+  object-fit: contain;
+  animation: rotateSwing 8s ease-in-out infinite;
+  -webkit-animation: rotateSwing 8s ease-in-out infinite;
+  transform-origin: center;
+  overflow: hidden;
+}
+
+@keyframes rotateSwing {
+  0%,
+  100% {
+    transform: rotate(0deg);
+    -webkit-transform: rotate(0deg);
+    -moz-transform: rotate(0deg);
+    -ms-transform: rotate(0deg);
+    -o-transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(30deg);
+    -webkit-transform: rotate(30deg);
+    -moz-transform: rotate(30deg);
+    -ms-transform: rotate(30deg);
+    -o-transform: rotate(30deg);
+  }
+}
+
+/** ================ Paragraph-3 ================ */
+
+#about-us .p-3 {
+  position: relative;
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  margin-top: 50px;
+  text-align: justify;
+}
+
+/* ! توت فرنگی */
+#about-us .p-3::before {
+  content: "";
+  width: 130px;
+  height: 130px;
+  position: absolute;
+  top: 0;
+  right: 5%;
+  z-index: -1;
+  background-image: url("../../assets/images/about-us-page/strawberry.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  filter: blur(0.6px);
+  -webkit-filter: blur(0.6px);
+  animation: move-up-down 8s ease-in-out infinite;
+  -webkit-animation: move-up-down 8s ease-in-out infinite;
+  transform-origin: center;
+}
+
+@keyframes move-up-down {
+  0%,
+  100% {
+    transform: translateY(0);
+    -webkit-transform: translateY(0);
+    -moz-transform: translateY(0);
+    -ms-transform: translateY(0);
+    -o-transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-40px);
+    -webkit-transform: translateY(-40px);
+    -moz-transform: translateY(-40px);
+    -ms-transform: translateY(-40px);
+    -o-transform: translateY(-40px);
+  }
+}
+
+/** ================ Paragraph-4 ================ */
+
+#about-us .p-4 {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#about-us .p-4 p {
+  margin: 50px 0;
+  text-align: center;
+}
+
+/** ================ Drink Image ================ */
+
+#about-us .drink {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+#about-us .drink img {
+  width: 80%;
+  height: auto;
+  object-fit: contain;
+}
+
+/** ================ Responsive ================ */
+@media (min-width: 600px) {
+  #about-us .container {
+    padding: 0 12%;
+  }
+}
+@media (min-width: 768px) and (max-width: 991px) {
+  #about-us .intro .poster {
+    width: 450px;
+  }
+  #about-us .intro .titles p {
+    font-size: var(--text-extra);
+  }
+  #about-us h2 {
+    font-weight: 500;
+    font-size: var(--text-xxl);
+  }
+  #about-us p {
+    font-size: var(--text-xxl);
+  }
+  #about-us .blueberry {
+    width: calc(100% + 15%);
+    height: 120px;
+  }
+  #about-us .blueberry img:first-child {
+    width: 65px;
+    height: 65px;
+  }
+  #about-us .blueberry img:last-child {
+    width: 55px;
+    height: 55px;
+  }
+  #about-us .strainer img {
+    width: 60%;
+  }
+  #about-us .p-2 p {
+    width: 70%;
+  }
+  #about-us .p-2 img {
+    top: -100px;
+    right: 70%;
+    width: 300px;
+    height: 300px;
+  }
+  #about-us .p-3::before {
+    width: 150px;
+    height: 150px;
+    right: 10%;
+  }
+  #about-us .p-4 {
+    width: 80%;
+  }
+  #about-us .drink img {
+    width: 60%;
+  }
+}
+@media (min-width: 992px) {
+  #about-us .container {
+    padding: 0 7%;
+  }
 }
