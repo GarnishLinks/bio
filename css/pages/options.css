@@ -1,0 +1,441 @@
+#options {
+  position: relative;
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  overflow-x: hidden;
+  padding-top: 80px;
+}
+
+#options .description {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: justify;
+}
+
+#options .description h2 {
+  width: 100%;
+  text-align: right;
+}
+
+#options .description .attention {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+  padding: 15px;
+  font-size: var(--text-md);
+  margin-top: 20px;
+  background: #37373772;
+}
+
+#options .description .attention span {
+  color: var(--primary);
+  font-weight: 400;
+}
+
+#options .description .attention b {
+  font-weight: 500;
+}
+
+#options .description::before {
+  content: "";
+  width: 400px;
+  height: 400px;
+  position: absolute;
+  left: 0;
+  top: 100px;
+  z-index: -1;
+  opacity: 0.4;
+  background: url(../../assets/images/logos/Garnish-Logo-Icon-Primary.webp)
+    center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  transform: translateX(-40%);
+  -webkit-transform: translateX(-40%);
+  -moz-transform: translateX(-40%);
+  -ms-transform: translateX(-40%);
+  -o-transform: translateX(-40%);
+}
+
+#options h2 {
+  font-family: doran;
+  font-weight: 500;
+  color: var(--primary);
+  font-size: var(--text-xl);
+}
+
+#options h3 {
+  color: var(--white);
+  font-size: var(--text-lg);
+  padding-bottom: 10px;
+  text-align: justify;
+}
+
+#options p:not(.copyright p) {
+  color: var(--white);
+  font-size: var(--text-xl);
+}
+
+/** =============== Options =============== */
+
+#options .options {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+#options .options .category {
+  width: 100%;
+  height: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px 5px;
+  padding-top: 50px;
+}
+
+#options .options .category:last-child {
+  margin-bottom: 100px;
+}
+
+#options .options .category-title {
+  grid-column: 1 / -1;
+}
+
+#options .options .category-title h3 {
+  margin: 0;
+}
+
+#options .options .option {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  -webkit-border-radius: 8px;
+  -moz-border-radius: 8px;
+  -ms-border-radius: 8px;
+  -o-border-radius: 8px;
+  overflow: hidden;
+  background: url(../../assets/images/bg-colors/gradient-white-gray.webp) center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  aspect-ratio: 1 / 1.4;
+}
+
+/*? card  */
+
+#options .options .option .card {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 2px;
+}
+
+#options .options .option .card figure {
+  width: 100%;
+  height: 65%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 7px;
+  -webkit-border-radius: 7px;
+  -moz-border-radius: 7px;
+  -ms-border-radius: 7px;
+  -o-border-radius: 7px;
+  border: 1px solid var(--black);
+}
+
+#options .options .option .card figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#options .options .option .card .title {
+  width: 100%;
+  height: 35%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#options .options .option .card .title p {
+  color: var(--black);
+  font-size: var(--text-md);
+  font-weight: 400;
+  line-height: 1.3;
+  text-align: center;
+  margin: 0;
+  padding-top: 5px;
+}
+
+/*? details  */
+
+#options .options .option .details {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: calc(var(--frame-width) * 0.9);
+  height: auto;
+  max-height: calc(var(--frame-height) * 0.9);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  z-index: 6;
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background: url(../../assets/images/bg-colors/light-gray.webp) center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  transform: translate(-50%, -50%);
+  display: none;
+  border: 1.5px solid var(--primary-dark);
+}
+
+#options .options .option .details.active {
+  display: flex;
+  animation: detailsShow 0.2s ease-out;
+  -webkit-animation: detailsShow 0.2s ease-out;
+}
+
+@keyframes detailsShow {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.7);
+    -webkit-transform: translate(-50%, -50%) scale(0.7);
+    -moz-transform: translate(-50%, -50%) scale(0.7);
+    -ms-transform: translate(-50%, -50%) scale(0.7);
+    -o-transform: translate(-50%, -50%) scale(0.7);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+    -webkit-transform: translate(-50%, -50%) scale(1);
+    -moz-transform: translate(-50%, -50%) scale(1);
+    -ms-transform: translate(-50%, -50%) scale(1);
+    -o-transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+#options .options .option .details.closing {
+  display: flex;
+  animation: detailsHide 0.2s ease-in forwards;
+  -webkit-animation: detailsHide 0.2s ease-in forwards;
+}
+
+@keyframes detailsHide {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+    -webkit-transform: translate(-50%, -50%) scale(1);
+    -moz-transform: translate(-50%, -50%) scale(1);
+    -ms-transform: translate(-50%, -50%) scale(1);
+    -o-transform: translate(-50%, -50%) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.7);
+    -webkit-transform: translate(-50%, -50%) scale(0.7);
+    -moz-transform: translate(-50%, -50%) scale(0.7);
+    -ms-transform: translate(-50%, -50%) scale(0.7);
+    -o-transform: translate(-50%, -50%) scale(0.7);
+  }
+}
+
+/* Overlays on background details when they are activated */
+#options .details-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 6;
+  background: rgba(0, 0, 0, 0.809);
+  display: none;
+}
+
+#options.details-open .details-overlay {
+  display: block;
+}
+
+#options .options .option .details.container {
+  padding: 0 15px;
+}
+
+#options .options .option .details .caption {
+  width: 100%;
+  height: max-content;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+#options .options .option .details .caption h2 {
+  width: 100%;
+  padding: 25px 0 10px 0;
+  text-align: right;
+  font-weight: 600;
+  color: var(--white);
+  text-shadow: 5px 0px 20px black;
+}
+
+#options .options .option .details .caption p {
+  font-family: doran;
+  font-size: var(--text-lg);
+  text-align: justify;
+  text-shadow: 2px 0px 20px black;
+  margin-bottom: 0px;
+  font-weight: 400;
+}
+
+#options .options .option .details .caption p b {
+  text-shadow: 1px 0px 2px black;
+  color: var(--primary);
+  font-weight: 400;
+}
+
+#options .options .option .details .pics {
+  width: 100%;
+  height: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+  padding: 10px 0 20px 0;
+}
+
+#options .options .option .details figure {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid var(--primary-dark);
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+  overflow: hidden;
+}
+
+#options .options .option .details figure img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+#options .options .option .details .close-btn {
+  position: sticky;
+  bottom: 8px;
+  left: 0;
+  width: 100%;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  background: url(../../assets/images/bg-colors/primary.webp) center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  flex-shrink: 0;
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+
+#options .options .option .details .close-btn p {
+  margin: 0;
+  padding: 0;
+  font-weight: 400;
+}
+
+#options .options .option .details::-webkit-scrollbar {
+  width: 2px;
+}
+
+#options .options .option .details::-webkit-scrollbar-thumb {
+  background: var(--border);
+}
+
+/** =============== Responsive =============== */
+@media (min-width: 600px) {
+  #options .container {
+    padding: 0 12%;
+  }
+}
+@media (min-width: 768px) and (max-width: 991px) {
+  #options h2 {
+    font-size: var(--text-xxl);
+    text-align: right;
+  }
+  #options h3,
+  #options .description .attention {
+    font-size: var(--text-xl);
+  }
+  #options p:not(.copyright p),
+  #options .options .option .card .title p,
+  #options .options .option .details .caption p {
+    font-size: var(--text-xxl);
+  }
+  #options .description::before {
+    width: 450px;
+    height: 450px;
+    top: 130px;
+  }
+  #options .description .attention {
+    width: 95%;
+  }
+  #options .options .option {
+    cursor: pointer;
+  }
+  #options .options .option .details {
+    width: calc(var(--frame-width) * 0.8);
+    border-radius: 20px;
+  }
+  #options .options .option .details.container {
+    padding: 0 30px;
+  }
+  #options .options .option .details .pics {
+    gap: 10px;
+  }
+  #options .options .option .details figure {
+    border-radius: 20px;
+  }
+  #options .options .option .details .close-btn {
+    height: 60px;
+    border-radius: 15px;
+  }
+}
+
+@media (min-width: 992px) {
+  #options .container {
+    padding: 0 7%;
+  }
+}
