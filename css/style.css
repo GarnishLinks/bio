@@ -22,13 +22,14 @@
 #bio {
   position: relative;
   width: 100%;
-  height: 100vh;
+  height: 100dvh;
   z-index: 0;
   display: grid;
   grid-template-columns: 100%;
   grid-template-rows: 20% 50% 30%;
   align-items: center;
   justify-content: center;
+  padding: 5% 0;
 }
 
 #bio .background {
@@ -78,8 +79,8 @@
   width: 100%;
   height: 100%;
   display: flex;
-  align-items: flex-end;
-  justify-content: flex-start;
+  align-items: flex-start;
+  justify-content: flex-end;
   padding-bottom: 40px;
 }
 
@@ -106,7 +107,7 @@
   flex-direction: column;
   align-items: center;
   justify-content: flex-end;
-  padding-bottom: 10%;
+  padding: 0 5% 10% 5%;
 }
 
 #bio .contact-us .links {
@@ -127,7 +128,7 @@
   position: absolute;
   bottom: -33px;
   left: 42%;
-  background: url(../assets/images/follow-us.png) no-repeat center;
+  background: url(../assets/images/follow-us.webp) no-repeat center;
   background-size: contain;
 }
 
@@ -346,27 +347,12 @@
 }
 
 @media (min-width: 768px) {
-  .container {
-    padding: 3% 3%;
-  }
   #bio .profile .logo {
     width: 40%;
   }
 }
 
 @media (min-width: 1024px) {
-  body {
-    width: 360px;
-    margin: 0 auto;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
-  #bio {
-    width: 360px;
-    aspect-ratio: 9/16;
-    height: auto;
-  }
   #bio .profile .logo {
     width: 50%;
   }
@@ -382,28 +368,5 @@
   }
   #bio .contact-us .links::after {
     bottom: -33px;
-  }
-}
-
-@media (min-aspect-ratio: 1/1) {
-  body {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
-  #bio {
-    width: 360px;
-    aspect-ratio: 9/16;
-    height: auto;
-  }
-  .container {
-    padding: 20px 20px;
-  }
-  #bio .contact-us .links {
-    width: 100%;
-  }
-  #bio .contact-us .links .top-links a,
-  #bio .contact-us .links .bottom-links a {
-    height: 60px;
   }
 }
